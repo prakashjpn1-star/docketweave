@@ -1,0 +1,12 @@
+{
+  "schema_version": 1,
+  "command_id": "cmd-kiran-vote-01",
+  "actor_id": "member-kiran",
+  "target_id": "display-ballot-1",
+  "expected_revision": "2",
+  "payload": {
+    "ballot_id": "display-ballot-1",
+    "expected_vote_revision": "0",
+    "choice": "YES"
+  }
+}

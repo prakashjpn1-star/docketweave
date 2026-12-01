@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "specification_revision": "display-spec-r1",
+  "clauses": [
+    {
+      "clause_id": "display-packaging",
+      "parent_id": null,
+      "order": "1",
+      "text": "Packs use blue labels.",
+      "text_sha256": "7ca10b5db74b2968c36d9175f34279e53238394a5bccd92f1b189101b6a71d2b"
+    }
+  ]
+}

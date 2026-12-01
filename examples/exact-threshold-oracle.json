@@ -1,0 +1,10 @@
+{
+  "kind": "HAND_DERIVED_EXPECTATION",
+  "eligible": "5",
+  "yes": "2",
+  "no": "1",
+  "abstain": "0",
+  "quorum_met": true,
+  "approval_met": true,
+  "outcome": "ACCEPTED"
+}

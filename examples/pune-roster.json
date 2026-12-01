@@ -1,0 +1,21 @@
+{
+  "schema_version": 1,
+  "ballot_id": "display-ballot-1",
+  "amendment_id": "green-labels",
+  "amendment_revision": "1",
+  "eligible_members": [
+    "member-anjali",
+    "member-kiran",
+    "member-lata",
+    "member-meera",
+    "member-ravi"
+  ],
+  "quorum": {
+    "numerator": "3",
+    "denominator": "5"
+  },
+  "approval": {
+    "numerator": "2",
+    "denominator": "3"
+  }
+}

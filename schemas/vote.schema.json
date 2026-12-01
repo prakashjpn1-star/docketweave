@@ -1,0 +1,30 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://raw.githubusercontent.com/prakashjpn1-star/docketweave/refs/heads/main/schemas/vote.schema.json",
+  "title": "DocketWeave vote",
+  "description": "Vote mutation payload. Voter identity comes from the actor bound to the local session.",
+  "type": "object",
+  "additionalProperties": false,
+  "properties": {
+    "ballot_id": {
+      "type": "string",
+      "pattern": "^[A-Za-z0-9][A-Za-z0-9._:-]{0,127}$"
+    },
+    "expected_vote_revision": {
+      "type": "string",
+      "pattern": "^(0|[1-9][0-9]*)$"
+    },
+    "choice": {
+      "enum": [
+        "YES",
+        "NO",
+        "ABSTAIN"
+      ]
+    }
+  },
+  "required": [
+    "ballot_id",
+    "expected_vote_revision",
+    "choice"
+  ]
+}

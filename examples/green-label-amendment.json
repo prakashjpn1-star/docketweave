@@ -1,0 +1,15 @@
+{
+  "schema_version": 1,
+  "amendment_id": "green-labels",
+  "revision": "1",
+  "specification_revision": "display-spec-r1",
+  "clause_id": "display-packaging",
+  "base_sha256": "7ca10b5db74b2968c36d9175f34279e53238394a5bccd92f1b189101b6a71d2b",
+  "kind": "REPLACE",
+  "span": {
+    "start_cp": "10",
+    "end_cp": "14"
+  },
+  "replace_with": "green",
+  "prerequisite_ids": []
+}

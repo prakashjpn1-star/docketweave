@@ -1,0 +1,53 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://raw.githubusercontent.com/prakashjpn1-star/docketweave/refs/heads/main/schemas/ballot-oracle.schema.json",
+  "title": "DocketWeave ballot-oracle",
+  "description": "Expected exact counts and threshold results. An executable vote run must provide actual frozen receipts separately.",
+  "type": "object",
+  "additionalProperties": false,
+  "properties": {
+    "kind": {
+      "const": "HAND_DERIVED_EXPECTATION"
+    },
+    "eligible": {
+      "type": "string",
+      "pattern": "^(0|[1-9][0-9]*)$"
+    },
+    "yes": {
+      "type": "string",
+      "pattern": "^(0|[1-9][0-9]*)$"
+    },
+    "no": {
+      "type": "string",
+      "pattern": "^(0|[1-9][0-9]*)$"
+    },
+    "abstain": {
+      "type": "string",
+      "pattern": "^(0|[1-9][0-9]*)$"
+    },
+    "quorum_met": {
+      "type": "boolean"
+    },
+    "approval_met": {
+      "type": "boolean"
+    },
+    "outcome": {
+      "enum": [
+        "ACCEPTED",
+        "QUORUM_FAILED",
+        "APPROVAL_FAILED",
+        "NO_DECISIVE_VOTE"
+      ]
+    }
+  },
+  "required": [
+    "kind",
+    "eligible",
+    "yes",
+    "no",
+    "abstain",
+    "quorum_met",
+    "approval_met",
+    "outcome"
+  ]
+}

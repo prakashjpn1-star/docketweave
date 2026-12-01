@@ -1,0 +1,50 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://raw.githubusercontent.com/prakashjpn1-star/docketweave/refs/heads/main/schemas/error.schema.json",
+  "title": "DocketWeave error",
+  "description": "Error envelope. Common codes include INVALID_INPUT, VERSION_CONFLICT, COMMAND_CONFLICT, BODY_LIMIT, LIMIT, PUBLICATION_BLOCKED.",
+  "type": "object",
+  "additionalProperties": false,
+  "properties": {
+    "code": {
+      "type": "string",
+      "pattern": "^[A-Za-z0-9][A-Za-z0-9._:-]{0,127}$"
+    },
+    "message": {
+      "type": "string",
+      "maxLength": 1000000
+    },
+    "current_revision": {
+      "anyOf": [
+        {
+          "type": "string",
+          "pattern": "^(0|[1-9][0-9]*)$"
+        },
+        {
+          "type": "null"
+        }
+      ]
+    },
+    "blocking_ids": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "pattern": "^[A-Za-z0-9][A-Za-z0-9._:-]{0,127}$"
+      },
+      "maxItems": 200,
+      "minItems": 0,
+      "uniqueItems": false
+    },
+    "correlation_id": {
+      "type": "string",
+      "pattern": "^[A-Za-z0-9][A-Za-z0-9._:-]{0,127}$"
+    }
+  },
+  "required": [
+    "code",
+    "message",
+    "current_revision",
+    "blocking_ids",
+    "correlation_id"
+  ]
+}
